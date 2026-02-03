@@ -1,0 +1,16 @@
+@"
+# secrets
+.end
+.end.*
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+
+# deps/build
+**/node_modules/
+**/dist/
+**/build/
+*.log
+"@ | Set-Content -Encoding utf8 .gitignore
